@@ -5,6 +5,10 @@ Identifies the best path to navigate terrain when using UCS and A*.
 ![Maze Solver Demo](assets/demo.gif)
 
 
+## Refurbished from CSUF
+https://github.com/nubekanobe/MazeSolver.git
+Contributers: Joseph Rangel, Abdul, Ashahmir
+
 ### Requirements:  
 1. pygame install 
 
